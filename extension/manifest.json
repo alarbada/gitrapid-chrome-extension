@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "GitRapid",
+  "version": "0.1.0",
+  "description": "Adds a 'GitRapid' link to the bottom right of the page to the equivalent page on GitRapid.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://github.com/*",
+        "http://github.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
+
+
